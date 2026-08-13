@@ -1,0 +1,14 @@
+#include <stdio.h>
+int main()
+{
+    int age = 25;
+    float value = 10.5;
+    char grade = 'A';
+
+    if(age > 18)
+    {
+        printf("Eligible");
+    }
+
+    return 0;
+}
